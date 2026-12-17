@@ -28,7 +28,7 @@ curl -X POST https://api.parcelpine.example/v1/labels \
   }'
 ```
 
-A successful request returns the label and its tracking number.
+A successful request returns the label and also its tracking number.
 
 ```json
 {
